@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peek Planner - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <button
+        class="sidebar-toggle"
+        id="sidebarToggle"
+        aria-label="Toggle sidebar"
+      >
+        &#9776;
+      </button>
+
+      <div class="logo-section">
+        <img src="assets\peek planner (2).png" alt="logo" class="logo" />
+        <h2>Peek Planner</h2>
+      </div>
+      <ul class="nav-links">
+        <li>
+          <a href="#" data-section="dashboard" class="active">Dashboard</a>
+        </li>
+        <li><a href="#" data-section="tasks">Task List</a></li>
+        <li><a href="#" data-section="addTask">Add Task</a></li>
+        <li><a href="#" data-section="trash">Trash</a></li>
+        <li><a href="#" data-section="profile">Profile</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <section id="dashboardSection">
+        <h1>Dashboard</h1>
+        <p id="task-summary">You've completed 0 tasks!</p>
+        <p class="motivation">💡 You can do it! One step at a time.</p>
+        <div class="progress-container">
+          <div class="progress-bar" id="progress-bar">0%</div>
+        </div>
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+
+      <section id="tasksSection" style="display: none">
+        <h2>All Tasks</h2>
+        <ul id="fullTaskList"></ul>
+      </section>
+
+      <section id="addTaskSection" style="display: none">
+        <h2>Add New Task</h2>
+        <form id="addTaskForm">
+          <input type="text" id="taskTitle" placeholder="Task Title" required />
+          <input type="date" id="taskDue" required />
+          <button type="submit">Add Task</button>
+        </form>
+      </section>
+
+      <section id="trashSection" style="display: none">
+        <h2>Trash</h2>
+        <ul id="trashList"></ul>
+      </section>
+
+      <section id="profileSection" style="display: none">
+        <h2>Profile</h2>
+        <form id="updateProfileForm">
+          <input type="text" id="profileName" placeholder="Name" required />
+          <input type="email" id="profileEmail" disabled />
+          <input
+            type="password"
+            id="profilePassword"
+            placeholder="New Password"
+          />
+          <button type="submit">Update Profile</button>
+        </form>
+        <button id="logoutBtn">Logout</button>
+      </section>
+    </div>
+
+    <footer>
+      <p>
+        <strong>Peek Planner</strong> helps you stay organized, track tasks, and
+        boost productivity.
+      </p>
+      <p>Made with ❤️ by Sejal Singh</p>
+    </footer>
+    <div id="toast"></div>
+    <script src="dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Peek Planner - Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <img src="assets/peek planner (2).png" alt="Peek Planner Logo" />
+        <h1>Peek Planner</h1>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+      <h2>Organize your day with ease</h2>
+      <p>
+        Plan, track and complete tasks quickly. Get started to create your first
+        task and boost productivity.
+      </p>
+      <button id="getStartedBtn" class="btn primary">Get Started</button>
+    </main>
+
+    <!-- Features Section -->
+    <section class="features" aria-label="Key features">
+      <h2>Why Peek Planner?</h2>
+      <ul>
+        <li>Simple and intuitive task management</li>
+        <li>Set deadlines & reminders</li>
+        <li>Track progress easily</li>
+      </ul>
+    </section>
+
+    <!-- Authentication Modal -->
+    <div id="authModal" class="modal" aria-hidden="true">
+      <div
+        id="modalContent"
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="formTitle"
+      >
+        <button id="closeBtn" class="close" aria-label="Close form">
+          &times;
+        </button>
+        <div class="form-panel">
+          <h2 id="formTitle">Login</h2>
+          <form id="authForm" novalidate>
+            <div id="nameGroup" class="field" style="display: none">
+              <label for="name">Full name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Your full name"
+              />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="field password-field">
+              <label for="password">Password</label>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="At least 6 characters"
+                required
+              />
+              
+
+              <button
+                id="togglePwd"
+                type="button"
+                class="pwd-toggle"
+                aria-label="Show password"
+              >
+                Show
+              </button>
+            </div>
+            <button id="submitBtn" class="btn primary fullwidth" type="submit">
+              Login
+            </button>
+            <div class="password-strength-container">
+  <label for="passwordStrength">Password Strength:</label>
+  <div id="passwordStrength" class="strength-bar">
+    <div class="strength-fill"></div>
+  </div>
+  <small id="strengthText" class="strength-text"></small>
+</div>
+
+          </form>
+          <p class="muted" id="switchText">
+            Don't have an account?
+            <button id="switchBtn" class="link-btn">Sign up</button>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <h2 class="footer-title">Peek Planner</h2>
+        <p class="footer-desc">
+          Keep organized, track tasks, and boost productivity.
+        </p>
+        <p class="footer-credit">Made with ❤️ by Sejal Singh</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
